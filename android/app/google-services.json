@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "907252361956",
+    "project_id": "fcmf-77e37",
+    "storage_bucket": "fcmf-77e37.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:907252361956:android:08f4f6b1d543c78d955af1",
+        "android_client_info": {
+          "package_name": "com.example.w14notifapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAhZxJrDLXz1Sq4BdDe8Y1wuNW25bG4-A4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
